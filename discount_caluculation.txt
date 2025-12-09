@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+int amount;
+scanf("%d", &amount);
+
+if(amount >= 5000)
+    printf("Discount = %d", amount * 20/100);
+else if(amount >= 2000)
+    printf("Discount = %d", amount * 10/100);
+else
+    printf("No Discount");
+
+
+}
